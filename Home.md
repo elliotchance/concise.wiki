@@ -1,11 +1,15 @@
 Concise is unit test framework for using plain English and minimal code, built on PHPUnit.
 
-## Matchers
+### Introduction
 
-* [Adding Custom Matchers](Adding Custom Matchers)
-* [Testing Matchers](Testing Matchers)
+* [Simple Example](Simple Example)
 
-## Assertions
+### Assertions
 
 * [Arbitrary Code in Assertions](Arbitrary Code in Assertions)
 * [Data Sets (Data Providers)](Data Sets (Data Providers))
+
+### Matchers
+
+* [Adding Custom Matchers](Adding Custom Matchers)
+* [Testing Matchers](Testing Matchers)
