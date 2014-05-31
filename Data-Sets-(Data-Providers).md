@@ -11,12 +11,12 @@ class AdditionTest extends TestCase
 			array(3, 5, 8),
 		);
 		return $this->assertionsForDataSet(
-			'{$self->calc->add(?, ?)} equals {?}',
+			'`$self->calc->add(?, ?)` equals `?`',
 			$cases
 		);
 	}
 }
 ```
 
-**Note: The placeholder `?` must be inside a `{}` block, even if it is by itself. See [
+**Note: The placeholder `?` must be inside a back tick block, even if it is by itself. See [
 Use bare ? in data set templates](https://github.com/elliotchance/concise/issues/1).**
