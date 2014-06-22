@@ -1,35 +1,53 @@
+Concise is unit test framework for using plain English and minimal code, built on PHPUnit.
+
+Simple Example
+--------------
+
 The assertion "x is not null" is taken directly from the method name:
 
 ```php
 class AttributeTest extends TestCase
 {
-	public function _test_x_is_not_null() {
+	public function test_x_is_not_null() {
 		$this->x = 123;
 	}
 }
 ```
 
-All _attributes_ are assigned to `$this` and can be used in assertions. More than likely you will want to be more descritive with your tests, even if it's only one assertions. You may name your testing method anything you want as long as it starts with `_test_` and returns a string that is the actual assertion:
+All _attributes_ are assigned to `$this` and can be used in assertions.
+
+### Arbitrary Code
+
+It is often nessesary and/or easier to use arbitrary code in the assertions themselfs. The following code is equivilent:
 
 ```php
-public function _test_XCantBeNull()
+public function testMyCalculator()
 {
-	$this->x = 123;
-	return 'x is not null';
+	$this->calc = new Calculator();
+	$this->answer = $self->calc->add(3, 5);
+	$this->assert('answer equals 8');
 }
 ```
 
-This principle can be extended further to use multiple assertions per test by returning an array of assertions:
-
 ```php
-public function _test_XCantBeNull()
+public function testMyCalculator()
 {
-	$this->x = 123;
-	return array(
-		'x is not null',
-		'x is an integer'
-	);
+	$this->calc = new Calculator();
+	$this->assert('`$self->calc->add(3, 5)` equals 8');
 }
 ```
 
-The assertions will be be shown as separate test results and all assertions will executed regardless of the outcomes of other individual assertions in the same test.
+Or, perhaps even more readable:
+
+```php
+public function setUp()
+{
+	parent::setUp();
+	$this->calc = new Calculator();
+}
+
+public function test_adding3and5_equals_8()
+{
+	$this->adding3and5 = $this->calc->add(3, 5);
+}
+```
