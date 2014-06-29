@@ -1,0 +1,1 @@
+Concise is unit test framework for using plain English and minimal code, built on PHPUnit.
