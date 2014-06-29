@@ -34,6 +34,34 @@ $defaultParser = \Concise\Syntax\MatcherParser::getInstance();
 $defaultParser->registerMatcher(new MyMatcher());
 ```
 
+## Limiting Matchers to Data Types
+
+You can alter the syntax of your matchers to only allow certain data types to be passed into arguments:
+
+```
+'?:array has at least ?:int items'
+```
+
+Your matcher can be guarenteed of these types so you need not do any further error checking. It may also serve as documentation to the person writing tests.
+
+If a value is passed that is different from what is listed then the test will fail with an appropriate message like:
+
+```
+Argument 1 (abc) must be int.
+```
+
+You may also specify multiple accepted types like:
+
+```
+'?:array,object has at least ?:int properties'
+```
+
+Or even use a black list (any type except objects or arrays are allowed):
+
+```
+'?:!object,array has length of ?:int'
+```
+
 ## Testing Your Matcher
 
 See [Testing Matchers](Testing Matchers)

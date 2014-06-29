@@ -13,6 +13,6 @@ public function _test_my_calculator()
 public function _test_my_calculator()
 {
 	$this->calc = new Calculator();
-	return '{$self->calc->add(3, 5)} equals 8';
+	return '`$self->calc->add(3, 5)` equals 8';
 }
 ```
