@@ -63,6 +63,8 @@ All method expectations must have an action except in the case of `never()`.
 
 Stubs and expectation share the same commonality when it comes to actions when the method is called.
 
+For convenience there is also an `expects` method that performs exactly the same way.
+
 Actions
 -------
 
