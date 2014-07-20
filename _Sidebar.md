@@ -1,12 +1,17 @@
 Introduction
 
  * [Simple Example](Simple Example)
+ * [Arbitrary Code in Assertions](Arbitrary Code in Assertions)
 
 Assertions
 
- * [Arbitrary Code in Assertions](Arbitrary Code in Assertions)
- * [Number Assertions](Number Assertions)
- * [Exception Assertions](Exception Assertions)
+ * [Arrays](Assertions-Arrays)
+ * [Basic](Assertions-Basic)
+ * [Booleans](Assertions-Booleans)
+ * [Exceptions](Assertions-Exceptions)
+ * [Numbers](Assertions-Numbers)
+ * [Objects](Assertions-Objects)
+ * [Strings](Assertions-Strings)
 
 Matchers
 
