@@ -1,26 +1,26 @@
 Introduction
 
- * [Simple Example](Simple Example)
- * [Arbitrary Code in Assertions](Arbitrary Code in Assertions)
+ * [[Simple Example]]
+ * [[Arbitrary Code in Assertions]]
 
 Assertions
 
- * [Arrays](Assertions-Arrays)
- * [Basic](Assertions-Basic)
- * [Booleans](Assertions-Booleans)
- * [Exceptions](Assertions-Exceptions)
- * [Numbers](Assertions-Numbers)
- * [Objects](Assertions-Objects)
- * [Strings](Assertions-Strings)
-
-Matchers
-
- * [Adding Custom Matchers](Adding Custom Matchers)
- * [Testing Matchers](Testing Matchers)
+ * [[Arrays|Assertions-for-Arrays]]
+ * [[Basic|Assertions-for-Basic]]
+ * [[Booleans|Assertions-for-Booleans]]
+ * [[Exceptions|Assertions-for-Exceptions]]
+ * [[Numbers|Assertions-for-Numbers]]
+ * [[Objects|Assertions-for-Objects]]
+ * [[Strings|Assertions-for-Strings]]
 
 Mocking
 
- * [Creating Mocks](Mocking#creating-mocks)
- * [Stubbing](Mocking#stubbing)
- * [Expectations](Mocking#expectation)
- * [Actions](Mocking#actions)
+ * [[Creating Mocks|Mocking#creating-mocks]]
+ * [[Stubbing|Mocking#stubbing]]
+ * [[Expectations|Mocking#expectation]]
+ * [[Actions|Mocking#actions]]
+
+Extending Concise
+
+ * [[Adding Custom Matchers]]
+ * [[Testing Matchers]]
