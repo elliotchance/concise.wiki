@@ -23,4 +23,6 @@ Mocking
  * [Creating Mocks](Mocking#creating-mocks)
  * [Stubbing](Mocking#stubbing)
  * [Expectations](Mocking#expectation)
+ * [Expected Arguments](Mocking#expected-arguments)
  * [Actions](Mocking#actions)
+ * [Limitations](Mocking#limitations)

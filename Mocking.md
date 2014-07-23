@@ -3,10 +3,18 @@ Creating Mocks
 
 _Normal mocks_ (or simply _mocks_) define the behavior for every method you expect to interact with. If you test interacts with any method other than what you have explicity stated an exception will be thrown.
 
-```
+```php
 $this->mock('\My\Class')
      ->expect('myMethod')->once()->andReturn(123)
      ->stub('myOtherMethod')->andThrow(new \Exception('Uh-oh!'));
+     ->done();
+```
+
+The class you are mocking must exist. Either already loaded or able to be loaded through the class loader(s). This is not a limitation because concise does this for safety. If you want to create a mock but you do not need to inherit from another class then you can leave the class name out and a mock will be created from a `\stdClass`:
+
+```php
+$this->mock()
+     ->expect('myMethod')->andReturn(123)
      ->done();
 ```
 
@@ -14,18 +22,64 @@ $this->mock('\My\Class')
 
 _Nice mocks_ work like the original object where if you don't specify a given action for a method it will perform as if the mock didn't exist (pass through to the original method).
  
-```
+```php
 $this->niceMock('\My\Class')
      ->...
      ->done();
 ```
 
+### Constructors
+
+If you are mocking a class with a constructor you can provide the constructor arguments as a second parameter:
+
+```php
+class MyClass
+{
+    public function __construct($number, $string) {}
+}
+
+$this->mock('\My\Class', array(123, 'foobar'))
+     ->...
+```
+
+### Programmatically Building Mocks
+
+You would have noticed that all mock definitions end with `done()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
+
+This allows you to generate mocks programmatically:
+
+```php
+public function createMockForCalc($expectsAdd = false)
+{
+    $mock = $this->mock('\My\Calculator');
+    if ($expectsAdd) {
+        $mock->expects('add');
+    }
+    else {
+        $mock->stub('add');
+    }
+    $mock->andReturn(8);
+  	return $mock->done();
+}
+```
+
+Conversely, you may use `done()` multiple times to generate different classes with the same rules:
+
+```php
+$mockTemplate = $this->mock()
+                     ->stub(['add' => 8]);
+$mock1 = $mockTemplate->done();
+$mock2 = $mockTemplate->done();
+
+echo get_class($mock1) . " " . get_class($mock2); // stdClass_abd1240f stdClass_4432eba7
+```
+
 Stubbing
 --------
 
-Stubbing is the act of changing the return value or associated action of a method. You are no specifing any expectation so the stub may be called zero or more times:
+_Stubbing_ is the act of changing the return value or associated action of a method when it is invoked (the basic principle of a mock). You are not specifing any expectation so the stubbed method may be called zero or more times:
 
-```
+```php
 $calculatorMock = $this->mock('\Calculator')
                        ->stub('add')->andReturn(8)
                        ->done();
@@ -33,13 +87,15 @@ $calculatorMock = $this->mock('\Calculator')
 $calculatorMock->add(); // returns 8
 ```
 
-If you only want to stub a method to return a value you can use the array version to specify one or more stubs:
+If you only want to stub a method to return a value then you can use the array version to specify one or more stubs:
 
-```
+```php
 $calculatorMock = $this->mock('\Calculator')
                        ->stub(['add' => 8])
                        ->done();
 ```
+
+Concise allows for all the same rules with `static` methods with exactly the same syntax.
 
 Expectations
 ------------
@@ -70,15 +126,26 @@ Actions
 
 Stubs (or expectations) can use one of the following actions:
 
- * `andReturn(value)` - return the fixed `value` of any type.
- * `andThrow(exception)` - throw the `exception` when the method is called.
+### andReturn(value)
 
-Arguments
----------
+Return `value` where `value` can be of of any type.
 
-Stubs may have an additional `with()` clause:
+### andThrow(exception)
 
+Throw the `exception` when the method is called.
+
+```php
+$this->mock()
+     ->stub('myMethod')->andThrow(new \Exception('Uh-oh!'))
+     ->done();
 ```
+
+Expected Arguments
+------------------
+
+Stubs and expectations may have an additional `with()` clause:
+
+```php
 $calculatorMock = $this->mock('\Calculator')
                        ->stub('add')->with(3, 5)->andReturn(8)
                        ->done();
@@ -86,16 +153,27 @@ $calculatorMock = $this->mock('\Calculator')
 $calculatorMock->add(3, 5); // returns 8
 ```
 
-It is important to note that you cannot specify multiple `with()` for each method so they are generally used more in with `expect()`.
+It is important to note that you cannot specify more than one `with()` condition for each method so they are generally used more in with `expect()`.
 
 Limitations
 -----------
 
-At this time there are several limitations to consider:
+### Traits & Interfaces
 
- * `abstract` classes and `traits` cannot be mocked.
- * `static` and `private` methods cannot be mocks (as per limitations with PHPUnit).
- * Properties cannot be mocked.
- * Each method may only have one rule attached (either a `stub` or `expect`) and so rules associated with calling the same method multiple times cannot be acheived.
- * The class you are mocking must exist. Either already loaded or able to be loaded through the class loader(s).
- * Constructors cannot be disabled or specified on mock creation.
+* A `trait` cannot be mocked: [Issue #66](https://github.com/elliotchance/concise/issues/66)
+* An `interface` cannot be mocked: [Issue #84](https://github.com/elliotchance/concise/issues/84)
+
+### Private Methods
+
+A `private` method is unsafe to mock because my mocking the method you will actually create a new method in the child class which may or may not perform as expected.
+
+### Consecutive Method Calls
+
+Each method may only have one rule attached (either a `stub` or `expect`) and so rules associated with calling the same method multiple times cannot be acheived.
+
+ * [Issue #73](https://github.com/elliotchance/concise/issues/73)
+ * [Issue #74](https://github.com/elliotchance/concise/issues/73)
+
+### Disabling Constructors
+
+Constructors cannot be disabled (or avoided): [Issue #65](https://github.com/elliotchance/concise/issues/65)
