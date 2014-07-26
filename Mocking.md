@@ -42,6 +42,14 @@ $this->mock('\My\Class', array(123, 'foobar'))
      ->...
 ```
 
+Or you can disable the original constructor:
+
+```php
+$this->mock('\My\Class')
+     ->disableConstructor()
+     ->...
+```
+
 ### Programmatically Building Mocks
 
 You would have noticed that all mock definitions end with `done()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
