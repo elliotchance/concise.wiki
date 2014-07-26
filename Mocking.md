@@ -183,7 +183,3 @@ Each method may only have one rule attached (either a `stub` or `expect`) and so
 
  * [Issue #73](https://github.com/elliotchance/concise/issues/73)
  * [Issue #74](https://github.com/elliotchance/concise/issues/73)
-
-### Disabling Constructors
-
-Constructors cannot be disabled (or avoided): [Issue #65](https://github.com/elliotchance/concise/issues/65)
