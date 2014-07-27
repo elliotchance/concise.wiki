@@ -13,6 +13,9 @@ Assertions
  * [[Objects|Assertions-for-Objects]]
  * [[Strings|Assertions-for-Strings]]
 
+- - -
+ * [[PHPUnit Assertions]]
+
 Mocking
 
  * [Creating Mocks](Mocking#creating-mocks)
