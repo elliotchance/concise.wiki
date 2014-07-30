@@ -20,6 +20,7 @@ Assertions
 Mocking
 
  * [Creating Mocks](Mocking#creating-mocks)
+ * [Exposing](Mocking#exposing)
  * [Stubbing](Mocking#stubbing)
  * [Expectations](Mocking#expectation)
  * [Expected Arguments](Mocking#expected-arguments)
