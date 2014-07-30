@@ -1,3 +1,3 @@
 **Assertions:** [[Arrays|Assertions-for-Arrays]] | [[Basic|Assertions-for-Basic]] | [[Booleans|Assertions-for-Booleans]] | [[Exceptions|Assertions-for-Exceptions]] | [[Numbers|Assertions-for-Numbers]] | [[Objects|Assertions-for-Objects]] | [[Strings|Assertions-for-Strings]] | [[PHPUnit Assertions]]<br/>
 **Mocking:** [Creating Mocks](Mocking#creating-mocks) | [Stubbing](Mocking#stubbing) | [Expectations](Mocking#expectation) | [Expected Arguments](Mocking#expected-arguments) | [Actions](Mocking#actions) | [Limitations](Mocking#limitations)<br/>
-**Extending Concise:** [[Adding Custom Matchers]] | [[Testing Matchers]]
+**Extending Concise:** [[Using Concise with Other Frameworks]] | [[Adding Custom Matchers]] | [[Testing Matchers]]
