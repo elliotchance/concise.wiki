@@ -88,7 +88,7 @@ The name of your class will be generated automatically to be unique, however if 
 
 ```php
 $mock = $this->mock('\My\Calculator')
-             ->setClassName('Calc')
+             ->setCustomClassName('Calc')
              ->done();
 echo get_class($mock);
 
@@ -99,7 +99,7 @@ If the class name you specify does not contain a namespace then it will be place
 
 ```php
 $mock = $this->mock('\My\Calculator')
-             ->setClassName('Secret\Location\Calc')
+             ->setCustomClassName('Secret\Location\Calc')
              ->done();
 echo get_class($mock);
 
@@ -110,7 +110,7 @@ Or even move the class into the global namespace by preceding the class name wit
 
 ```php
 $mock = $this->mock('\My\Calculator')
-             ->setClassName('\Calculator')
+             ->setCustomClassName('\Calculator')
              ->done();
 echo get_class($mock);
 
