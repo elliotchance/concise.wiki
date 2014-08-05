@@ -17,16 +17,17 @@ Assertions
 - - -
  * [[PHPUnit Assertions]]
 
-Mocking
+[[Mocking]]
 
- * [Creating Mocks](Mocking#creating-mocks)
- * [Exposing](Mocking#exposing)
- * [Stubbing](Mocking#stubbing)
- * [Expectations](Mocking#expectation)
- * [Expected Arguments](Mocking#expected-arguments)
- * [Actions](Mocking#actions)
- * [Limitations](Mocking#limitations)
+ * [[Creating Mocks]]
+ * [[Exposing]]
+ * [[Stubbing]]
+ * [[Expectations]]
+ * [[Expecting Arguments]]
+ * [[Actions]]
+ * [[Limitations|Mocking Limitations]]
 
 Extending Concise
+
  * [[Adding Custom Matchers]]
  * [[Testing Matchers]]

@@ -18,104 +18,7 @@ $this->mock()
      ->done();
 ```
 
-### Nice Mocks
-
-_Nice mocks_ work like the original object where if you don't specify a given action for a method it will perform as if the mock didn't exist (pass through to the original method).
- 
-```php
-$this->niceMock('\My\Class')
-     ->...
-     ->done();
-```
-
-### Constructors
-
-If you are mocking a class with a constructor you can provide the constructor arguments as a second parameter:
-
-```php
-class MyClass
-{
-    public function __construct($number, $string) {}
-}
-
-$this->mock('\My\Class', array(123, 'foobar'))
-     ->...
-```
-
-Or you can disable the original constructor:
-
-```php
-$this->mock('\My\Class')
-     ->disableConstructor()
-     ->...
-```
-
-### Programmatically Building Mocks
-
-You would have noticed that all mock definitions end with `done()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
-
-This allows you to generate mocks programmatically:
-
-```php
-public function createMockForCalc($expectsAdd = false)
-{
-    $mock = $this->mock('\My\Calculator');
-    if ($expectsAdd) {
-        $mock->expects('add');
-    }
-    else {
-        $mock->stub('add');
-    }
-    $mock->andReturn(8);
-  	return $mock->done();
-}
-```
-
-Conversely, you may use `done()` multiple times to generate different classes with the same rules:
-
-```php
-$mockTemplate = $this->mock()
-                     ->stub(['add' => 8]);
-$mock1 = $mockTemplate->done();
-$mock2 = $mockTemplate->done();
-
-echo get_class($mock1) . " " . get_class($mock2); // stdClass_abd1240f stdClass_4432eba7
-```
-
-### Changing the Class Name and Namespace
-
-The name of your class will be generated automatically to be unique, however if you want to name your class something specific you can specify this:
-
-```php
-$mock = $this->mock('\My\Calculator')
-             ->setCustomClassName('Calc')
-             ->done();
-echo get_class($mock);
-
-// My\Calc
-```
-
-If the class name you specify does not contain a namespace then it will be placed into the same namespace as the original class you are mocking. However, you can change the namespace completely by specifying the fully-qualified class:
-
-```php
-$mock = $this->mock('\My\Calculator')
-             ->setCustomClassName('Secret\Location\Calc')
-             ->done();
-echo get_class($mock);
-
-// Secret\Location\Calc
-```
-
-Or even move the class into the global namespace by preceding the class name with a backslash:
-
-```php
-$mock = $this->mock('\My\Calculator')
-             ->setCustomClassName('\Calculator')
-             ->done();
-echo get_class($mock);
-
-// Calculator
-```
+Read more in the [[full documentation|Creating Mocks]].
 
 Exposing
 --------
@@ -139,31 +42,7 @@ $mock = $this->niceMock('MyClass')
 $mock->foo();
 ```
 
-If you need to expose several methods there is also a variety of ways this can be done:
-
-```php
-$mock = $this->niceMock('MyClass')
-             ->expose('foo')
-             ->expose('bar')
-             ->done();
-```
-
-```php
-$mock = $this->niceMock('MyClass')
-             ->expose(['foo', 'bar'])
-             ->done();
-```
-
-```php
-$mock = $this->niceMock('MyClass')
-             ->expose('foo', 'bar')
-             ->done();
-```
-
-Some caveats:
-
- * The method you are exposing must exist, but it doesn't have to be `protected`. Exposing a `public` method is allowed but would have no effect.
- * You cannot expose a `private` method. If you try you will get an exception.
+Read more in the [[full documentation|Exposing]].
 
 Stubbing
 --------
@@ -178,15 +57,7 @@ $calculatorMock = $this->mock('\Calculator')
 $calculatorMock->add(); // returns 8
 ```
 
-If you only want to stub a method to return a value then you can use the array version to specify one or more stubs:
-
-```php
-$calculatorMock = $this->mock('\Calculator')
-                       ->stub(['add' => 8])
-                       ->done();
-```
-
-Concise allows for all the same rules with `static` methods with exactly the same syntax.
+Read more in the [[full documentation|Stubbing]].
 
 Expectations
 ------------
@@ -199,44 +70,15 @@ $calculatorMock = $this->mock('\Calculator')
                        ->done();
 ```
 
-The number of exptected times may be one of:
-
- * `never()` - fail if this method is called.
- * `once()` - must be exactly once.
- * `twice()` - must be called exactly twice.
- * `times(int)` - exact number of times.
-
-All method expectations must have an action except in the case of `never()`.
-
-Stubs and expectation share the same commonality when it comes to actions when the method is called.
-
-For convenience there is also an `expects` method that performs exactly the same way.
+Read more in the [[full documentation|Expectations]].
 
 Actions
 -------
 
-Stubs (or expectations) can use one of the following actions:
+Read more in the [[full documentation|Actions]].
 
-### andReturn(value)
-
-Return `value` where `value` can be of of any type.
-
-### andReturnSelf()
-
-Return the mock instance (`return $this`). This is useful when you are mocking classes that using the chaining principle with methods.
-
-### andThrow(exception)
-
-Throw the `exception` when the method is called.
-
-```php
-$this->mock()
-     ->stub('myMethod')->andThrow(new \Exception('Uh-oh!'))
-     ->done();
-```
-
-Expected Arguments
-------------------
+Expecting Arguments
+-------------------
 
 Stubs and expectations may have an additional `with()` clause:
 
@@ -248,25 +90,9 @@ $calculatorMock = $this->mock('\Calculator')
 $calculatorMock->add(3, 5); // returns 8
 ```
 
-It is important to note that you cannot specify more than one `with()` condition for each method so they are generally used more in with `expect()`.
+Read more in the [[full documentation|Expecting Arguments]].
 
 Limitations
 -----------
 
-### Traits & Interfaces
-
-* A `trait` cannot be mocked: [Issue #66](https://github.com/elliotchance/concise/issues/66)
-* An `interface` cannot be mocked: [Issue #84](https://github.com/elliotchance/concise/issues/84)
-
-### Private & Final
-
-A `private` method is unsafe to mock because my mocking the method you will actually create a new method in the child class which may or may not perform as expected.
-
-Classes that are `final` will not be available to mock - an exception will be thrown if this is attempted. This also applies to `final` methods.
-
-### Consecutive Method Calls
-
-Each method may only have one rule attached (either a `stub` or `expect`) and so rules associated with calling the same method multiple times cannot be acheived.
-
- * [Issue #73](https://github.com/elliotchance/concise/issues/73)
- * [Issue #74](https://github.com/elliotchance/concise/issues/73)
+There are some limitations listed in the [[full documentation|Mocking Limitations]].
