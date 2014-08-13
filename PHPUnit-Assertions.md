@@ -499,10 +499,10 @@ PHPUnit:
 $this->assertStringEqualsFile('/home/sb/expected', 'actual');
 ```
 
-There is no direct assertion for concise (https://github.com/elliotchance/concise/issues/100), however one solution may be:
+Concise:
 
 ```php
-$this->assert(explode("\n", 'actual'), equals, file('/home/sb/expected'));
+$this->assert("foobar", equals, '/home/sb/expected');
 ```
 
 assertStringStartsWith()

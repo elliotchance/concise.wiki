@@ -10,6 +10,7 @@ Assertions
  * [[Basic|Assertions-for-Basic]]
  * [[Booleans|Assertions-for-Booleans]]
  * [[Exceptions|Assertions-for-Exceptions]]
+ * [[Files|Assertions-for-Files]]
  * [[Numbers|Assertions-for-Numbers]]
  * [[Objects|Assertions-for-Objects]]
  * [[Strings|Assertions-for-Strings]]
