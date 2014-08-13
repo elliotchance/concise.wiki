@@ -209,7 +209,11 @@ PHPUnit offers a more specialised version of equals when using floating-point va
 $this->assertEquals(1.0, 1.1, '', 0.2);
 ```
 
-There is currently no assertion for this in concise. See https://github.com/elliotchance/concise/issues/94
+Concise:
+
+```php
+$this->assert(1.0, equals, 1.1, within, 0.2);
+```
 
 assertFalse()
 -------------
