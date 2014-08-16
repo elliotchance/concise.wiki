@@ -1,7 +1,6 @@
 Introduction
 
  * [[Simple Example]]
- * [[Arbitrary Code in Assertions]]
  * [[Using Concise with Other Frameworks]]
 
 Assertions
