@@ -22,9 +22,8 @@ class AttributeTest extends TestCase
 
 		// or you can create your assertion by chaining
 		$this->assert($result, exactly_equals, 123);
-
-		// you may prefer assert_that
-		assert_that($answer, is_an_associative_array);
+		$this->assert($answer, is_an_associative_array);
+		$this->assert($array, has_key, 'foo', with_value, 'bar');
 	}
 
 	// the assertion can be taken directly from the method name
