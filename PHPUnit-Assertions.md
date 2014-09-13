@@ -1,9 +1,15 @@
 Overview
 ========
 
-Concise will have equilivilents for most of the assertions in PHPUnit, and there is always more on the way. This page acts a cheat sheet.
+Concise will have equivalents for most of the assertions in PHPUnit, and there is always more on the way. This page acts
+a cheat sheet.
 
-PHPUnit allows all assertions to have a custom message on failure. Concise does not yet do this, but the functionality is on the way: https://github.com/elliotchance/concise/issues/83
+PHPUnit allows all assertions to have a custom message on failure. This can also be achieved in Concise by adding an
+`on error` clause:
+
+```php
+$this->assert($a, equals, $b, on_error, 'Oh noes!');
+```
 
  * [[assertArrayHasKey()|PHPUnit Assertions#assertarrayhaskey]]
  * [[assertClassHasAttribute()|PHPUnit Assertions#assertclasshasattribute]]
@@ -532,7 +538,8 @@ Not supported.
 assertThat()
 ------------
 
-`assertThat` is not a single assertion, so it is difficult to compare directly to Concise. At the moment Concise does not have the ability to chain multiple assertion into a single one.
+`assertThat` is not a single assertion, so it is difficult to compare directly to Concise. At the moment Concise does
+not have the ability to chain multiple assertion into a single one.
 
 assertTrue()
 ------------
