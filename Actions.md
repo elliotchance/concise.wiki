@@ -42,6 +42,43 @@ $mock->myMethod(); // 123
 When using multiple return values the method can not be called more times than you have return values for - othersise an
 exception is thrown.
 
+### andReturnCallback()
+
+Return the value returned by a callback function.
+
+```php
+$mock = $this->mock()
+             ->stub('myMethod')->andReturnCallback(function () {
+                return 'foo';
+             })
+             ->done();
+$mock->myMethod(); // 'foo'
+```
+
+The return value is evaluated when the invocation is made, so you can return different values for each invocation. If
+you want to return separate callbacks for each invocation you can use the provided `$count`:
+
+```php
+$mock = $this->mock()
+             ->stub('myMethod')->andReturnCallback(function ($count) {
+                return $count;
+             })
+             ->done();
+$mock->myMethod(); // 1
+$mock->myMethod(); // 2
+```
+
+The invocation arguments are also provided to you through a second parameter:
+
+```php
+$mock = $this->mock()
+             ->stub('myMethod')->andReturnCallback(function ($count, array $args) {
+                return $args[1];
+             })
+             ->done();
+$mock->myMethod('foo', 'bar'); // bar
+```
+
 ### andReturnSelf()
 
 Return the mock instance (`return $this`). This is useful when you are mocking classes that using the chaining principle
