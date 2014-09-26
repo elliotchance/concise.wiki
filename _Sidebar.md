@@ -3,6 +3,10 @@ Introduction
  * [[Simple Example]]
  * [[Using Concise with Other Frameworks]]
 
+CLI
+
+ * [[Color Schemes]]
+
 Assertions
 
  * [[Arrays|Assertions-for-Arrays]]
