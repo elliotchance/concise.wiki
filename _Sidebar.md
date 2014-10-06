@@ -2,6 +2,7 @@ Introduction
 
  * [[Simple Example]]
  * [[Using Concise with Other Frameworks]]
+ * [[Using CI]]
 
 CLI
 
