@@ -13,7 +13,7 @@ Assertions
  * [[Arrays|Assertions-for-Arrays]]
  * [[Basic|Assertions-for-Basic]]
  * [[Booleans|Assertions-for-Booleans]]
- * [[Date/Time|Assertions-for-Timestamps]]
+ * [[Date and Time|Assertions-for-Date-and-Time]]
  * [[Exceptions|Assertions-for-Exceptions]]
  * [[Files|Assertions-for-Files]]
  * [[Numbers|Assertions-for-Numbers]]

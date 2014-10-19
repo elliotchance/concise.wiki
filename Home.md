@@ -123,6 +123,11 @@ Matchers
 * `? is truthy` - Assert a value is a non false-like value.
 * `true` - Always pass.
 
+### Date and Time
+
+* `date ?:int,string,DateTime is after ?:int,string,DateTime` - A date/time is after another date/time.
+* `date ?:int,string,DateTime is before ?:int,string,DateTime` - A date/time is before another date/time.
+
 ### Exceptions
 
 * `?:callable does not throw ?:class` - Assert that a specific exception is not thrown.
@@ -203,11 +208,6 @@ Matchers
 * `?:string ends with ?:string` - Assert a string ends with another string.
 * `?:string equals file ?:string` - Compare string value with the contents of a file.
 * `?:string starts with ?:string` - Assert a string starts (begins) with another string.
-
-### Timestamps
-
-* `date ?:int,string,DateTime is after ?:int,string,DateTime` - A date/time is after another date/time.
-* `date ?:int,string,DateTime is before ?:int,string,DateTime` - A date/time is before another date/time.
 
 
 <!-- end matchers -->
