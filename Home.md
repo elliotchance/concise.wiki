@@ -204,5 +204,10 @@ Matchers
 * `?:string equals file ?:string` - Compare string value with the contents of a file.
 * `?:string starts with ?:string` - Assert a string starts (begins) with another string.
 
+### Timestamps
+
+* `date ?:int,string,DateTime is after ?:int,string,DateTime` - A date/time is after another date/time.
+* `date ?:int,string,DateTime is before ?:int,string,DateTime` - A date/time is before another date/time.
+
 
 <!-- end matchers -->
