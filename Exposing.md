@@ -17,7 +17,7 @@ class MyClass
 ```php
 $mock = $this->niceMock('MyClass')
              ->expose('foo')
-             ->done();
+             ->get();
 $mock->foo();
 ```
 
@@ -28,19 +28,19 @@ be done:
 $mock = $this->niceMock('MyClass')
              ->expose('foo')
              ->expose('bar')
-             ->done();
+             ->get();
 ```
 
 ```php
 $mock = $this->niceMock('MyClass')
              ->expose(['foo', 'bar'])
-             ->done();
+             ->get();
 ```
 
 ```php
 $mock = $this->niceMock('MyClass')
              ->expose('foo', 'bar')
-             ->done();
+             ->get();
 ```
 
 Some caveats:
