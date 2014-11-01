@@ -18,7 +18,9 @@ Assertions
  * [[Files|Assertions-for-Files]]
  * [[Numbers|Assertions-for-Numbers]]
  * [[Objects|Assertions-for-Objects]]
+ * [[Strings|Assertions-for-Regular-Expressions]]
  * [[Strings|Assertions-for-Strings]]
+ * [[Strings|Assertions-for-Types]]
 
 - - -
  * [[PHPUnit Assertions]]
