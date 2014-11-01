@@ -6,12 +6,12 @@
 * `?:object has property ?:string with value ?` - Assert that an object has a property with a specific value.
 * `? is an object` - Assert value is an object.
 * `?:object is an instance of ?:class` - Assert an objects class or subclass.
-  * `?:object is instance of ?:class`
-  * `?:object instance of ?:class`
+* `?:object is instance of ?:class` - Assert an objects class or subclass.
+* `?:object instance of ?:class` - Assert an objects class or subclass.
 * `? is not an object` - Assert a value is not an object.
 * `?:object is not an instance of ?:class` - Assert than an object is not a class or subclass.
-  * `?:object is not instance of ?:class`
-  * `?:object not instance of ?:class`
+* `?:object is not instance of ?:class` - Assert than an object is not a class or subclass.
+* `?:object not instance of ?:class` - Assert than an object is not a class or subclass.
 
 
 <!-- end assertions -->
