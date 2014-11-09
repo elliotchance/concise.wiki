@@ -11,9 +11,9 @@
 * `? is an object` - Assert value is an object.
 * `? is false` - Assert value is false.
 * `? is falsy` - Assert a value is a false-like value.
-* `?:object is an instance of ?:class` - Assert an objects class or subclass.
-* `?:object is instance of ?:class` - Assert an objects class or subclass.
-* `?:object instance of ?:class` - Assert an objects class or subclass.
+* `?:object,class is an instance of ?:class` - Assert an objects class or subclass.
+* `?:object,class is instance of ?:class` - Assert an objects class or subclass.
+* `?:object,class instance of ?:class` - Assert an objects class or subclass.
 * `? is not a boolean` - Assert a value is not true or false.
 * `? is not a bool` - Assert a value is not true or false.
 * `? is not a number` - Assert that a value is not an integer or floating-point.
