@@ -31,7 +31,9 @@ An anonymous function with any prototype, and example would be `function ($foo) 
 The full qualified name of a class or interface. It is also a requirment that this class/interface exist. It may or may not be prefixed with a backslash. Some examples include:
 
 `ReflectionClass`
+
 `\ReflectionClass`
+
 `Concise\TestCase`
 
 ## `double` or `float`
