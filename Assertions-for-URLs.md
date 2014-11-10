@@ -1,14 +1,14 @@
 <!-- start assertions -->
 
-* `url ?:string has scheme ?:string` - URL has scheme.
-* `url ?:string has host ?:string` - URL has host.
-* `url ?:string has port ?:int` - URL has port.
-* `url ?:string has user ?:string` - URL has user.
-* `url ?:string has password ?:string` - URL has password.
-* `url ?:string has path ?:string` - URL has path.
-* `url ?:string has query ?:string` - URL has query.
-* `url ?:string has fragment ?:string` - URL has fragment.
-* `url ?:string is valid` - Validate URL.
+* **url [[string|Data Types]] has scheme [[string|Data Types]]** - URL has scheme.
+* **url [[string|Data Types]] has host [[string|Data Types]]** - URL has host.
+* **url [[string|Data Types]] has port [[int|Data Types]]** - URL has port.
+* **url [[string|Data Types]] has user [[string|Data Types]]** - URL has user.
+* **url [[string|Data Types]] has password [[string|Data Types]]** - URL has password.
+* **url [[string|Data Types]] has path [[string|Data Types]]** - URL has path.
+* **url [[string|Data Types]] has query [[string|Data Types]]** - URL has query.
+* **url [[string|Data Types]] has fragment [[string|Data Types]]** - URL has fragment.
+* **url [[string|Data Types]] is valid** - Validate URL.
 
 
 <!-- end assertions -->

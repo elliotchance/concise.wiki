@@ -1,19 +1,19 @@
 <!-- start assertions -->
 
-* `?:string contains string ?:string` - A string contains a substring
-* `?:string contains string ?:string ignoring case` - A string contains a substring (ignoring case-sensitivity)
-* `?:string does not contain string ?:string` - A string does not contain a substring.
-* `?:string does not contain string ?:string ignoring case` - A string does not contain a substring (ignoring case-sensitivity)
-* `? is a string` - Assert value is a string.
-* `?:string is blank` - Assert a string is zero length.
-* `? is not a string` - Assert a value is not a string.
-* `?:string is not blank` - Assert a string has at least one character.
-* `? does not end with ?` - Assert a string does not end with another string.
-* `?:string does not equal file ?:string` - Compare string value with the contents of a file.
-* `? does not start with ?` - Assert a string does not not start (begin) with another string.
-* `?:string ends with ?:string` - Assert a string ends with another string.
-* `?:string equals file ?:string` - Compare string value with the contents of a file.
-* `?:string starts with ?:string` - Assert a string starts (begins) with another string.
+* **[[string|Data Types]] contains string [[string|Data Types]]** - A string contains a substring
+* **[[string|Data Types]] contains string [[string|Data Types]] ignoring case** - A string contains a substring (ignoring case-sensitivity)
+* **[[string|Data Types]] does not contain string [[string|Data Types]]** - A string does not contain a substring.
+* **[[string|Data Types]] does not contain string [[string|Data Types]] ignoring case** - A string does not contain a substring (ignoring case-sensitivity)
+* **[[mixed|Data Types]] is a string** - Assert value is a string.
+* **[[string|Data Types]] is blank** - Assert a string is zero length.
+* **[[mixed|Data Types]] is not a string** - Assert a value is not a string.
+* **[[string|Data Types]] is not blank** - Assert a string has at least one character.
+* **[[mixed|Data Types]] does not end with [[mixed|Data Types]]** - Assert a string does not end with another string.
+* **[[string|Data Types]] does not equal file [[string|Data Types]]** - Compare string value with the contents of a file.
+* **[[mixed|Data Types]] does not start with [[mixed|Data Types]]** - Assert a string does not not start (begin) with another string.
+* **[[string|Data Types]] ends with [[string|Data Types]]** - Assert a string ends with another string.
+* **[[string|Data Types]] equals file [[string|Data Types]]** - Compare string value with the contents of a file.
+* **[[string|Data Types]] starts with [[string|Data Types]]** - Assert a string starts (begins) with another string.
 
 
 <!-- end assertions -->

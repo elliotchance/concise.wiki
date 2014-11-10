@@ -1,31 +1,31 @@
 <!-- start assertions -->
 
-* `?:number is between ?:number and ?:number` - A number must be between two values (inclusive).
-* `?:number between ?:number and ?:number` - A number must be between two values (inclusive).
-* `?:number does not equal ?:number within ?:number` - Assert two values are not close to each other.
-* `?:number equals ?:number within ?:number` - Assert two values are close to each other.
-* `? is a number` - Assert that a value is an integer or floating-point.
-* `? is an int` - Assert value is an integer type.
-* `? is an integer` - Assert value is an integer type.
-* `?:number is greater than ?:number` - A number is greater than another number.
-* `?:number greater than ?:number` - A number is greater than another number.
-* `?:number gt ?:number` - A number is greater than another number.
-* `?:number is greater than or equal to ?:number` - A number is greater than or equal to another number.
-* `?:number greater than or equal ?:number` - A number is greater than or equal to another number.
-* `?:number gte ?:number` - A number is greater than or equal to another number.
-* `?:number is less than ?:number` - A number is less than another number.
-* `?:number less than ?:number` - A number is less than another number.
-* `?:number lt ?:number` - A number is less than another number.
-* `?:number is less than or equal to ?:number` - A number is less than or equal to another number.
-* `?:number less than or equal ?:number` - A number is less than or equal to another number.
-* `?:number lte ?:number` - A number is less than or equal to another number.
-* `? is not a number` - Assert that a value is not an integer or floating-point.
-* `? is not an int` - Assert a value is not an integer type.
-* `? is not an integer` - Assert a value is not an integer type.
-* `? is not numeric` - Assert value is not a number or string that represents a number.
-* `? is numeric` - Assert value is a number or string that represents a number.
-* `?:number is not between ?:number and ?:number` - A number must not be between two values (inclusive).
-* `?:number not between ?:number and ?:number` - A number must not be between two values (inclusive).
+* **[[number|Data Types]] is between [[number|Data Types]] and [[number|Data Types]]** - A number must be between two values (inclusive).
+* **[[number|Data Types]] between [[number|Data Types]] and [[number|Data Types]]** - A number must be between two values (inclusive).
+* **[[number|Data Types]] does not equal [[number|Data Types]] within [[number|Data Types]]** - Assert two values are not close to each other.
+* **[[number|Data Types]] equals [[number|Data Types]] within [[number|Data Types]]** - Assert two values are close to each other.
+* **[[mixed|Data Types]] is a number** - Assert that a value is an integer or floating-point.
+* **[[mixed|Data Types]] is an int** - Assert value is an integer type.
+* **[[mixed|Data Types]] is an integer** - Assert value is an integer type.
+* **[[number|Data Types]] is greater than [[number|Data Types]]** - A number is greater than another number.
+* **[[number|Data Types]] greater than [[number|Data Types]]** - A number is greater than another number.
+* **[[number|Data Types]] gt [[number|Data Types]]** - A number is greater than another number.
+* **[[number|Data Types]] is greater than or equal to [[number|Data Types]]** - A number is greater than or equal to another number.
+* **[[number|Data Types]] greater than or equal [[number|Data Types]]** - A number is greater than or equal to another number.
+* **[[number|Data Types]] gte [[number|Data Types]]** - A number is greater than or equal to another number.
+* **[[number|Data Types]] is less than [[number|Data Types]]** - A number is less than another number.
+* **[[number|Data Types]] less than [[number|Data Types]]** - A number is less than another number.
+* **[[number|Data Types]] lt [[number|Data Types]]** - A number is less than another number.
+* **[[number|Data Types]] is less than or equal to [[number|Data Types]]** - A number is less than or equal to another number.
+* **[[number|Data Types]] less than or equal [[number|Data Types]]** - A number is less than or equal to another number.
+* **[[number|Data Types]] lte [[number|Data Types]]** - A number is less than or equal to another number.
+* **[[mixed|Data Types]] is not a number** - Assert that a value is not an integer or floating-point.
+* **[[mixed|Data Types]] is not an int** - Assert a value is not an integer type.
+* **[[mixed|Data Types]] is not an integer** - Assert a value is not an integer type.
+* **[[mixed|Data Types]] is not numeric** - Assert value is not a number or string that represents a number.
+* **[[mixed|Data Types]] is numeric** - Assert value is a number or string that represents a number.
+* **[[number|Data Types]] is not between [[number|Data Types]] and [[number|Data Types]]** - A number must not be between two values (inclusive).
+* **[[number|Data Types]] not between [[number|Data Types]] and [[number|Data Types]]** - A number must not be between two values (inclusive).
 
 
 <!-- end assertions -->

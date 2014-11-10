@@ -1,11 +1,11 @@
 <!-- start assertions -->
 
-* `?:string does not match regular expression ?:regex` - Assert a string does not match a regular expression.
-* `?:string doesnt match regular expression ?:regex` - Assert a string does not match a regular expression.
-* `?:string does not match regex ?:regex` - Assert a string does not match a regular expression.
-* `?:string doesnt match regex ?:regex` - Assert a string does not match a regular expression.
-* `?:string matches regular expression ?:regex` - Assert a string matches a regular expression
-* `?:string matches regex ?:regex` - Assert a string matches a regular expression
+* **[[string|Data Types]] does not match regular expression [[regex|Data Types]]** - Assert a string does not match a regular expression.
+* **[[string|Data Types]] doesnt match regular expression [[regex|Data Types]]** - Assert a string does not match a regular expression.
+* **[[string|Data Types]] does not match regex [[regex|Data Types]]** - Assert a string does not match a regular expression.
+* **[[string|Data Types]] doesnt match regex [[regex|Data Types]]** - Assert a string does not match a regular expression.
+* **[[string|Data Types]] matches regular expression [[regex|Data Types]]** - Assert a string matches a regular expression
+* **[[string|Data Types]] matches regex [[regex|Data Types]]** - Assert a string matches a regular expression
 
 
 <!-- end assertions -->
