@@ -1,14 +1,14 @@
 <!-- start assertions -->
 
-* **url [[string|Data Types]] has scheme [[string|Data Types]]** - URL has scheme.
-* **url [[string|Data Types]] has host [[string|Data Types]]** - URL has host.
-* **url [[string|Data Types]] has port [[int|Data Types]]** - URL has port.
-* **url [[string|Data Types]] has user [[string|Data Types]]** - URL has user.
-* **url [[string|Data Types]] has password [[string|Data Types]]** - URL has password.
-* **url [[string|Data Types]] has path [[string|Data Types]]** - URL has path.
-* **url [[string|Data Types]] has query [[string|Data Types]]** - URL has query.
-* **url [[string|Data Types]] has fragment [[string|Data Types]]** - URL has fragment.
-* **url [[string|Data Types]] is valid** - Validate URL.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has scheme [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has scheme.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has host [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has host.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has port [int](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has port.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has user [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has user.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has password [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has password.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has path [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has path.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has query [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has query.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) has fragment [string](https://github.com/elliotchance/concise/wiki/Data-Types)** - URL has fragment.
+* **url [string](https://github.com/elliotchance/concise/wiki/Data-Types) is valid** - Validate URL.
 
 
 <!-- end assertions -->

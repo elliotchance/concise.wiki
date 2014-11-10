@@ -1,11 +1,11 @@
 <!-- start assertions -->
 
-* **[[callable|Data Types]] does not throw [[class|Data Types]]** - Assert that a specific exception is not thrown.
-* **[[callable|Data Types]] does not throw exception** - Assert that no exception is thrown.
-* **[[callable|Data Types]] throws [[class|Data Types]]** - Assert a specific exception was thrown.
-* **[[callable|Data Types]] throws anything except [[class|Data Types]]** - Assert any exception except a specific one was thrown.
-* **[[callable|Data Types]] throws exactly [[class|Data Types]]** - Assert a specific exception was thrown.
-* **[[callable|Data Types]] throws exception** - Assert an exception was thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) does not throw [class](https://github.com/elliotchance/concise/wiki/Data-Types)** - Assert that a specific exception is not thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) does not throw exception** - Assert that no exception is thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) throws [class](https://github.com/elliotchance/concise/wiki/Data-Types)** - Assert a specific exception was thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) throws anything except [class](https://github.com/elliotchance/concise/wiki/Data-Types)** - Assert any exception except a specific one was thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) throws exactly [class](https://github.com/elliotchance/concise/wiki/Data-Types)** - Assert a specific exception was thrown.
+* **[callable](https://github.com/elliotchance/concise/wiki/Data-Types) throws exception** - Assert an exception was thrown.
 
 
 <!-- end assertions -->
