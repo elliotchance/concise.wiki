@@ -13,11 +13,14 @@ Assertions
  * [[Arrays|Assertions-for-Arrays]]
  * [[Basic|Assertions-for-Basic]]
  * [[Booleans|Assertions-for-Booleans]]
+ * [[Date and Time|Assertions-for-Date-and-Time]]
  * [[Exceptions|Assertions-for-Exceptions]]
  * [[Files|Assertions-for-Files]]
  * [[Numbers|Assertions-for-Numbers]]
  * [[Objects|Assertions-for-Objects]]
+ * [[Strings|Assertions-for-Regular-Expressions]]
  * [[Strings|Assertions-for-Strings]]
+ * [[Strings|Assertions-for-Types]]
 
 - - -
  * [[PHPUnit Assertions]]
