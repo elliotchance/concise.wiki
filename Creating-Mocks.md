@@ -7,7 +7,7 @@ _Normal mocks_ (or simply _mocks_) define the behavior for every method you expe
 $this->mock('\My\Class')
      ->expect('myMethod')->once()->andReturn(123)
      ->stub('myOtherMethod')->andThrow(new \Exception('Uh-oh!'));
-     ->done();
+     ->get();
 ```
 
 The class you are mocking must exist. Either already loaded or able to be loaded through the class loader(s). This is not a limitation because concise does this for safety. If you want to create a mock but you do not need to inherit from another class then you can leave the class name out and a mock will be created from a `\stdClass`:
@@ -15,7 +15,7 @@ The class you are mocking must exist. Either already loaded or able to be loaded
 ```php
 $this->mock()
      ->expect('myMethod')->andReturn(123)
-     ->done();
+     ->get();
 ```
 
 ### Nice Mocks
@@ -25,7 +25,7 @@ _Nice mocks_ work like the original object where if you don't specify a given ac
 ```php
 $this->niceMock('\My\Class')
      ->...
-     ->done();
+     ->get();
 ```
 
 ### Constructors
@@ -54,7 +54,7 @@ $this->mock('\My\Class')
 
 ### Programmatically Building Mocks
 
-You would have noticed that all mock definitions end with `done()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
+You would have noticed that all mock definitions end with `get()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
 
 This allows you to generate mocks programmatically:
 
@@ -69,17 +69,17 @@ public function createMockForCalc($expectsAdd = false)
         $mock->stub('add');
     }
     $mock->andReturn(8);
-  	return $mock->done();
+    return $mock->get();
 }
 ```
 
-Conversely, you may use `done()` multiple times to generate different classes with the same rules:
+Conversely, you may use `get()` multiple times to generate different classes with the same rules:
 
 ```php
 $mockTemplate = $this->mock()
                      ->stub(['add' => 8]);
-$mock1 = $mockTemplate->done();
-$mock2 = $mockTemplate->done();
+$mock1 = $mockTemplate->get();
+$mock2 = $mockTemplate->get();
 
 echo get_class($mock1) . " " . get_class($mock2); // stdClass_abd1240f stdClass_4432eba7
 ```
@@ -91,7 +91,7 @@ The name of your class will be generated automatically to be unique, however if 
 ```php
 $mock = $this->mock('\My\Calculator')
              ->setCustomClassName('Calc')
-             ->done();
+             ->get();
 echo get_class($mock);
 
 // My\Calc
@@ -102,7 +102,7 @@ If the class name you specify does not contain a namespace then it will be place
 ```php
 $mock = $this->mock('\My\Calculator')
              ->setCustomClassName('Secret\Location\Calc')
-             ->done();
+             ->get();
 echo get_class($mock);
 
 // Secret\Location\Calc
@@ -113,7 +113,7 @@ Or even move the class into the global namespace by preceding the class name wit
 ```php
 $mock = $this->mock('\My\Calculator')
              ->setCustomClassName('\Calculator')
-             ->done();
+             ->get();
 echo get_class($mock);
 
 // Calculator
