@@ -23,6 +23,7 @@ Assertions
  * [[Strings|Assertions-for-Types]]
 
 - - -
+ * [[Nesting Assertions]]
  * [[PHPUnit Assertions]]
 
 [[Mocking]]
