@@ -1,3 +1,8 @@
+v1.3.5
+------
+
+* Fixed bug where strings that were PHP function names would be mistaken for callable.
+
 v1.3.4
 ------
 
