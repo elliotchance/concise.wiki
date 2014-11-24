@@ -18,9 +18,9 @@ Assertions
  * [[Files|Assertions-for-Files]]
  * [[Numbers|Assertions-for-Numbers]]
  * [[Objects|Assertions-for-Objects]]
- * [[Strings|Assertions-for-Regular-Expressions]]
+ * [[Regular Expressions|Assertions-for-Regular-Expressions]]
  * [[Strings|Assertions-for-Strings]]
- * [[Strings|Assertions-for-Types]]
+ * [[Types|Assertions-for-Types]]
 
 - - -
  * [[Nesting Assertions]]
@@ -33,6 +33,7 @@ Assertions
  * [[Stubbing]]
  * [[Expectations]]
  * [[Expecting Arguments]]
+ * [[Manually Verifying|Manually Verifying Mocks]]
  * [[Actions]]
  * [[Limitations|Mocking Limitations]]
 
