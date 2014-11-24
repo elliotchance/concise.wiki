@@ -1,3 +1,8 @@
+v1.4.4
+------
+
+* Fixed bug when multiple unsatisfied `with()` result in failure.
+
 v1.4.3
 ------
 
