@@ -1,7 +1,19 @@
 Creating Mocks
 --------------
 
-_Normal mocks_ (or simply _mocks_) define the behavior for every method you expect to interact with. If you test interacts with any method other than what you have explicity stated an exception will be thrown.
+There are three types of mocks available:
+
+ * _Normal mocks_ (or simply _mocks_) define the behavior for every method you expect to interact
+   with. If you test interacts with any method other than what you have explicitly stated an
+   exception will be thrown.
+
+ * _Nice mocks_ work like the original object where if you don't specify a given action for a method
+   it will perform as if the mock didn't exist (pass through to the original method).
+
+ * _Partial mocks_ create a mock from an already existing object. This means you can add customer
+   rules to an object that already contains some arbitrary state.
+   
+### Normal Mocks
 
 ```php
 $this->mock('\My\Class')
@@ -10,7 +22,10 @@ $this->mock('\My\Class')
      ->get();
 ```
 
-The class you are mocking must exist. Either already loaded or able to be loaded through the class loader(s). This is not a limitation because concise does this for safety. If you want to create a mock but you do not need to inherit from another class then you can leave the class name out and a mock will be created from a `\stdClass`:
+The class you are mocking must exist. Either already loaded or able to be loaded through the class
+loader(s). This is not a limitation because concise does this for safety. If you want to create a
+mock but you do not need to inherit from another class then you can leave the class name out and a
+mock will be created from a `\stdClass`:
 
 ```php
 $this->mock()
@@ -19,8 +34,6 @@ $this->mock()
 ```
 
 ### Nice Mocks
-
-_Nice mocks_ work like the original object where if you don't specify a given action for a method it will perform as if the mock didn't exist (pass through to the original method).
  
 ```php
 $this->niceMock('\My\Class')
@@ -28,9 +41,24 @@ $this->niceMock('\My\Class')
      ->get();
 ```
 
+### Partial Mocks
+ 
+```php
+$calculator = new Calculator();
+$calculator->setMemory(10);
+
+$mock = $this->partialMock($calculator)
+             ->get();
+     
+
+$mock->addToMemory(20);
+$mock->getMemory(); // 30
+```
+
 ### Constructors
 
-If you are mocking a class with a constructor you can provide the constructor arguments as a second parameter:
+If you are mocking a class with a constructor you can provide the constructor arguments as a second
+parameter:
 
 ```php
 class MyClass
@@ -50,11 +78,16 @@ $this->mock('\My\Class')
      ->...
 ```
 
-**Note:** Constructors are always run by default, even in normal mocks (which have all methods stubbed off). The reason for this is even in a normal mock you may want the constructor to set up the state of the object, whilst leaving you with the ability to turn this off with `disableConstructor()`.
+**Note:** Constructors are always run by default, even in normal mocks (which have all methods
+stubbed off). The reason for this is even in a normal mock you may want the constructor to set up
+the state of the object, whilst leaving you with the ability to turn this off with
+`disableConstructor()`.
 
 ### Programmatically Building Mocks
 
-You would have noticed that all mock definitions end with `get()` which compiles the rules into the actual mock for use. If you try to use the object before then you will be talking to the `MockBuilder` instance.
+You would have noticed that all mock definitions end with `get()` which compiles the rules into the
+actual mock for use. If you try to use the object before then you will be talking to the
+`MockBuilder` instance.
 
 This allows you to generate mocks programmatically:
 
@@ -86,7 +119,8 @@ echo get_class($mock1) . " " . get_class($mock2); // stdClass_abd1240f stdClass_
 
 ### Changing the Class Name and Namespace
 
-The name of your class will be generated automatically to be unique, however if you want to name your class something specific you can specify this:
+The name of your class will be generated automatically to be unique, however if you want to name
+your class something specific you can specify this:
 
 ```php
 $mock = $this->mock('\My\Calculator')
@@ -97,7 +131,9 @@ echo get_class($mock);
 // My\Calc
 ```
 
-If the class name you specify does not contain a namespace then it will be placed into the same namespace as the original class you are mocking. However, you can change the namespace completely by specifying the fully-qualified class:
+If the class name you specify does not contain a namespace then it will be placed into the same
+namespace as the original class you are mocking. However, you can change the namespace completely by
+specifying the fully-qualified class:
 
 ```php
 $mock = $this->mock('\My\Calculator')
