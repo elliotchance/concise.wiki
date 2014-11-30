@@ -28,8 +28,23 @@ $this->mock()
      ->stub('myMethod')->andDo(function() use (&$calledOddTimes) {
          $calledOddTimes = !$calledOddTimes;
      }))
-     ->done();
+     ->get();
 $this->assert($calledOddTimes);
+```
+
+`andDo` will pass through arguments:
+
+```php
+$mock = $this->mock('MyClass')
+             ->expect('foo')->andDo(function ($a, $b) {
+                 echo $a + $b;
+             })
+             ->get();
+
+$mock->foo(3, 5);
+
+// prints:
+// 8
 ```
 
 ### andReturn(value)
