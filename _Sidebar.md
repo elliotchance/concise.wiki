@@ -50,8 +50,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[andReturnProperty()|Actions#andreturnproperty]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[andReturnSelf()|Actions#andreturnself]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Actions#andthrowexception]]<br/>
-**[[Limitations|Mocking Limitations]]**
-&nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Limitations#traits]]
+**[[Limitations|Mocking Limitations]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Limitations#traits]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Private & Final|Mocking-Limitations#private--final]]
 
 #### Extending Concise
