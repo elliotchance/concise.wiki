@@ -35,6 +35,8 @@ Mocking
   * [[Programmatically Building Mocks|Creating Mocks#programmatically-building-mocks]]
   * [[Changing the Class Name and Namespace|Creating-Mocks#changing-the-class-name-and-namespace]]
  * [[Exposing]]
+  * [[Exposing Methods|Exposing]]
+  * [[Exposing Properties|Exposing#exposing-properties]]
  * [[Stubbing]]
  * [[Expectations]]
  * [[Expecting Arguments]]
