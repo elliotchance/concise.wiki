@@ -37,9 +37,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Exposing Methods|Exposing]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Exposing Properties|Exposing#exposing-properties]]<br/>
 **[[Stubbing]]**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Actions on Multiple Methods|Stubbing#setting-the-same-actions-on-multiple-methods]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Actions on Multiple Methods]]<br/>
 **[[Expectations]]**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Expectations on Multiple Methods|Expectations#setting-the-same-expectations-on-multiple-methods]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Expectations on Multiple Methods]]<br/>
 **[[Expecting Arguments]]**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Ignoring Parameter Values|Expecting-Arguments#ignoring-parameter-values]]<br/>
 **[[Manually Verifying|Manually Verifying Mocks]]**<br/>
