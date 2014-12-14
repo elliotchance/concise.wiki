@@ -38,11 +38,22 @@ Mocking
   * [[Exposing Methods|Exposing]]
   * [[Exposing Properties|Exposing#exposing-properties]]
  * [[Stubbing]]
+  * [[Setting the Same Actions on Multiple Methods|Stubbing#setting-the-same-actions-on-multiple-methods]]
  * [[Expectations]]
+  * [[Setting the Same Expectations on Multiple Methods|Expectations#setting-the-same-expectations-on-multiple-methods]]
  * [[Expecting Arguments]]
+  * [[Ignoring Parameter Values|Expecting-Arguments#ignoring-parameter-values]]
  * [[Manually Verifying|Manually Verifying Mocks]]
  * [[Actions]]
+  * [[andDo(callback)|Actions#anddocallback]]
+  * [[andReturn(value)|Actions#andreturnvalue]]
+  * [[andReturnCallback(callback)|Actions#andreturncallbackcallback]]
+  * [[andReturnProperty()|Actions#andreturnproperty]]
+  * [[andReturnSelf()|Actions#andreturnself]]
+  * [[andThrow(exception)|Actions#andthrowexception]]
  * [[Limitations|Mocking Limitations]]
+  * [[Traits|Mocking-Limitations#traits]]
+  * [[Private & Final|Mocking-Limitations#private--final]]
 
 Extending Concise
 
