@@ -43,13 +43,13 @@
 **[[Expecting Arguments]]**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Ignoring Parameter Values|Expecting-Arguments#ignoring-parameter-values]]<br/>
 **[[Manually Verifying|Manually Verifying Mocks]]**<br/>
-**[[Actions]]**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andDo(callback)|Actions#anddocallback]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andReturn(value)|Actions#andreturnvalue]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnCallback(callback)|Actions#andreturncallbackcallback]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnProperty()|Actions#andreturnproperty]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnSelf()|Actions#andreturnself]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Actions#andthrowexception]]<br/>
+**Actions**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andDo(callback)|Do (Action)]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturn(value)|Return (Action)]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnCallback(callback)|Return Callback (Action)]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnProperty()|Return Property (Action)]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnSelf()|Return Self (Action)]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Throw (Action)]]<br/>
 **[[Limitations|Mocking Limitations]]**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Limitations#traits]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Private & Final|Mocking-Limitations#private--final]]
