@@ -1,0 +1,1 @@
+Return the mock instance (`return $this`). This is useful when you are mocking classes that using the chaining principle with methods.
