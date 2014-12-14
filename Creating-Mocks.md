@@ -3,57 +3,15 @@ Creating Mocks
 
 There are three types of mocks available:
 
- * _Normal mocks_ (or simply _mocks_) define the behavior for every method you expect to interact
+ * _[[Normal mocks|Normal Mocks]]_ (or simply _mocks_) define the behavior for every method you expect to interact
    with. If you test interacts with any method other than what you have explicitly stated an
    exception will be thrown.
 
- * _Nice mocks_ work like the original object where if you don't specify a given action for a method
+ * _[[Nice mocks|Nice Mocks]]_ work like the original object where if you don't specify a given action for a method
    it will perform as if the mock didn't exist (pass through to the original method).
 
- * _Partial mocks_ create a mock from an already existing object. This means you can add customer
+ * _[[Partial mocks|Partial Mocks]]_ create a mock from an already existing object. This means you can add customer
    rules to an object that already contains some arbitrary state.
-   
-### Normal Mocks
-
-```php
-$this->mock('\My\Class')
-     ->expect('myMethod')->once()->andReturn(123)
-     ->stub('myOtherMethod')->andThrow(new \Exception('Uh-oh!'));
-     ->get();
-```
-
-The class you are mocking must exist. Either already loaded or able to be loaded through the class
-loader(s). This is not a limitation because concise does this for safety. If you want to create a
-mock but you do not need to inherit from another class then you can leave the class name out and a
-mock will be created from a `\stdClass`:
-
-```php
-$this->mock()
-     ->expect('myMethod')->andReturn(123)
-     ->get();
-```
-
-### Nice Mocks
- 
-```php
-$this->niceMock('\My\Class')
-     ->...
-     ->get();
-```
-
-### Partial Mocks
- 
-```php
-$calculator = new Calculator();
-$calculator->setMemory(10);
-
-$mock = $this->partialMock($calculator)
-             ->get();
-     
-
-$mock->addToMemory(20);
-$mock->getMemory(); // 30
-```
 
 ### Constructors
 
