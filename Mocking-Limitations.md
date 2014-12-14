@@ -1,10 +1,9 @@
 Mocking Limitations
 -------------------
 
-### Traits & Interfaces
+### Traits
 
 * A `trait` cannot be mocked: [Issue #66](https://github.com/elliotchance/concise/issues/66)
-* An `interface` cannot be mocked: [Issue #84](https://github.com/elliotchance/concise/issues/84)
 
 ### Private & Final
 
