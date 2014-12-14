@@ -26,47 +26,33 @@
 
 #### Mocking
 
-[[Creating Mocks]]
-
- * [[Normal Mocks]]
- * [[Nice Mocks]]
- * [[Partial Mocks]]
- * [[Constructors]]
- * [[Programmatically Building Mocks]]
- * [[Changing the Class Name and Namespace|Changing the Class Name and Namespace of a Mock]]
-
-[[Exposing]]
-
- * [[Exposing Methods|Exposing]]
- * [[Exposing Properties|Exposing#exposing-properties]]
-
-[[Stubbing]]
-
- * [[Setting the Same Actions on Multiple Methods|Stubbing#setting-the-same-actions-on-multiple-methods]]
-
-[[Expectations]]
-
- * [[Setting the Same Expectations on Multiple Methods|Expectations#setting-the-same-expectations-on-multiple-methods]]
-
-[[Expecting Arguments]]
-
- * [[Ignoring Parameter Values|Expecting-Arguments#ignoring-parameter-values]]
-
-[[Manually Verifying|Manually Verifying Mocks]]
-
-[[Actions]]
-
- * [[andDo(callback)|Actions#anddocallback]]
- * [[andReturn(value)|Actions#andreturnvalue]]
- * [[andReturnCallback(callback)|Actions#andreturncallbackcallback]]
- * [[andReturnProperty()|Actions#andreturnproperty]]
- * [[andReturnSelf()|Actions#andreturnself]]
- * [[andThrow(exception)|Actions#andthrowexception]]
-
-[[Limitations|Mocking Limitations]]
-
- * [[Traits|Mocking-Limitations#traits]]
- * [[Private & Final|Mocking-Limitations#private--final]]
+**[[Creating Mocks]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Normal Mocks]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Nice Mocks]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Partial Mocks]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Constructors]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Programmatically Building Mocks]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Changing the Class Name and Namespace|Changing the Class Name and Namespace of a Mock]]<br/>
+**[[Exposing]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Exposing Methods|Exposing]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Exposing Properties|Exposing#exposing-properties]]<br/>
+**[[Stubbing]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Actions on Multiple Methods|Stubbing#setting-the-same-actions-on-multiple-methods]]<br/>
+**[[Expectations]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Expectations on Multiple Methods|Expectations#setting-the-same-expectations-on-multiple-methods]]<br/>
+**[[Expecting Arguments]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Ignoring Parameter Values|Expecting-Arguments#ignoring-parameter-values]]<br/>
+**[[Manually Verifying|Manually Verifying Mocks]]**<br/>
+**[[Actions]]**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andDo(callback)|Actions#anddocallback]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturn(value)|Actions#andreturnvalue]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnCallback(callback)|Actions#andreturncallbackcallback]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnProperty()|Actions#andreturnproperty]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andReturnSelf()|Actions#andreturnself]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Actions#andthrowexception]]<br/>
+**[[Limitations|Mocking Limitations]]**
+&nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Limitations#traits]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[Private & Final|Mocking-Limitations#private--final]]
 
 #### Extending Concise
 
