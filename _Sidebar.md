@@ -28,6 +28,12 @@ Assertions
 Mocking
 
  * [[Creating Mocks]]
+  * [[Normal Mocks|Creating Mocks#normal-mocks]]
+  * [[Nice Mocks|Creating Mocks#nice-mocks]]
+  * [[Partial Mocks|Creating Mocks#partial-mocks]]
+  * [[Constructors|Creating Mocks#constructors]]
+  * [[Programmatically Building Mocks|Creating Mocks#programmatically-building-mocks]]
+  * [[Changing the Class Name and Namespace|Creating-Mocks#changing-the-class-name-and-namespace]]
  * [[Exposing]]
  * [[Stubbing]]
  * [[Expectations]]
