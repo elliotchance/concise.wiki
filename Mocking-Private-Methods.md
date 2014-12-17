@@ -1,0 +1,1 @@
+A `private` method is unsafe to mock because by mocking the method you will actually create a new method in the child class which may or may not perform as expected.
