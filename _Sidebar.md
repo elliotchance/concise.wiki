@@ -50,9 +50,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[andReturnProperty()|Return Property (Action)]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[andReturnSelf()|Return Self (Action)]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Throw (Action)]]<br/>
-**[[Limitations|Mocking Limitations]]**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Limitations#traits]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Private & Final|Mocking-Limitations#private--final]]
+**Limitations**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Traits]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Final Classes/Methods|Mocking-Final-Classes-and-Methods]]
 
 #### Extending Concise
 
