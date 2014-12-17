@@ -1,0 +1,1 @@
+A `trait` cannot be mocked: [Issue #66](https://github.com/elliotchance/concise/issues/66)
