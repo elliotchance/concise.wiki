@@ -52,7 +52,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[andThrow(exception)|Throw (Action)]]<br/>
 **Limitations**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Traits|Mocking-Traits]]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Final Classes/Methods|Mocking-Final-Classes-and-Methods]]
+&nbsp;&nbsp;&nbsp;&nbsp;[[Final Classes/Methods|Mocking-Final-Classes-and-Methods]]<br/>
+**[[Setting Properties|Setting a Property When Creating a Mock]]**<br/>
 
 #### Extending Concise
 
