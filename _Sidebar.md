@@ -34,7 +34,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[[Programmatically Building Mocks]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Changing the Class Name and Namespace|Changing the Class Name and Namespace of a Mock]]<br/>
 **Exposing**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[[Methods|Exposing Methods]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[[Methods|Exposing Methods]] / [[All Methods|Exposing All Methods In a Mock]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Properties|Exposing Properties]]<br/>
 **[[Stubbing]]**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[[Setting the Same Actions on Multiple Methods]]<br/>
