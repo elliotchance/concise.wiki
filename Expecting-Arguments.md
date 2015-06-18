@@ -6,7 +6,7 @@ Stubs and expectations may have an additional `with()` clause:
 ```php
 $calculatorMock = $this->mock('\Calculator')
                        ->stub('add')->with(3, 5)->andReturn(8)
-                       ->done();
+                       ->get();
 
 $calculatorMock->add(3, 5); // returns 8
 ```
@@ -17,7 +17,7 @@ You may specify more than one `with()` condition to handle different scenarios:
 $calculatorMock = $this->mock('\Calculator')
                        ->stub('add')->with(3, 5)->andReturn(8)
                                     ->with(2, 7)->andReturn(9)
-                       ->done();
+                       ->get();
 ```
 
 ### Using expect()
@@ -28,7 +28,7 @@ When you are using `with()` you cannot specify the number of expected calls for 
 $calculatorMock = $this->mock('\Calculator')
                        ->expects('add')->with(3, 5)->twice()
                                        ->with(2, 7)
-                       ->done();
+                       ->get();
 ```
 
 In the example above `add(3, 5)` must be invoked twice _and_ `add(2, 7)` must be invoked once (the `expects` clause will default to once).
@@ -41,5 +41,5 @@ provided by `Concise\TestCase`:
 ```php
 $calculatorMock = $this->mock('\Calculator')
                        ->expects('add')->with(3, self::ANYTHING)
-                       ->done();
+                       ->get();
 ```
